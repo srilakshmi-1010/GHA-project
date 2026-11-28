@@ -1,0 +1,19 @@
+# Workflow
+# Should have a name
+name: Hello
+# on tells when the workflow has to run
+on:
+  workflow_dispatch: 
+# Jobs
+# Should be inside the workflow
+# job tells what the workflow should do
+# there can be one or more jobs
+# jobs is an object so needs indentation
+jobs:
+  say-hello:
+    # creates a ephemeral container with Ubuntu running
+    runs-on: ubuntu-latest
+    # container will have steps to execute, hence name those steps and run has the command
+    steps:
+      - name: say hello to everyone
+        run: echo "Hello all!"
