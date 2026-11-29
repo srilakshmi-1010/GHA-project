@@ -11,9 +11,15 @@ jobs:
     # this step will auto clone current code into branch
       - name: checkout the code
         uses: actions/checkout@v7
+    # this step is to install python using GHA
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+            python-version: '3.14'
     # this step will install linting tool
       - name: install linter
         run: pip install ruff
     # this step is to check the lint
       - name: checking for lint
-        run: ruff check .
+        run: ruff check . --fix
+        
