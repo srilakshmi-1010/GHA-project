@@ -1,0 +1,13 @@
+# Goal of your workflow
+# Whenever someone makes a change in app.py Linting is checked
+name: Auto-Linter
+on:
+  push:
+    paths: "*.py"
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+    # this step will auto clone current code into branch
+      - name: checkout the code
+        uses: actions/checkout@v7
