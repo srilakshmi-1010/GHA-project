@@ -16,4 +16,5 @@ jobs:
       - name: Build and push
         uses: docker/build-push-action@v7
         with:
-          tags: ${{ vars.DOCKERHUB_USERNAME }}/app.py:latest
+          push: true
+          tags: ${{ vars.DOCKERHUB_USERNAME }}/demo-app:latest
